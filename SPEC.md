@@ -1,5 +1,7 @@
 # prismctl spec
 
+> Current implementation note: the shipped CLI covers the core workflows in this spec, with Fabric as the currently supported loader. Some ambitious items in this document remain future-facing, especially canonical modpack export and richer provider support.
+
 ## Global flags
 
 ```bash
